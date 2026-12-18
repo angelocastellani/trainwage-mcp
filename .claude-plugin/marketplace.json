@@ -1,0 +1,16 @@
+{
+  "name": "trainwage-mcp",
+  "description": "Trainwage: Paid AI training jobs checked by hand: pay as published, where open, red flags, scam check.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@trainwage.com"
+  },
+  "plugins": [
+    {
+      "name": "trainwage",
+      "source": "./",
+      "description": "Paid AI training jobs checked by hand: pay as published, where open, red flags, scam check.",
+      "version": "1.0.0"
+    }
+  ]
+}

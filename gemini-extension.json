@@ -1,0 +1,11 @@
+{
+  "name": "trainwage",
+  "version": "1.0.0",
+  "description": "Paid AI training jobs checked by hand: pay as published, where open, red flags, scam check.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "trainwage": {
+      "httpUrl": "https://trainwage.com/mcp?src=gemini"
+    }
+  }
+}

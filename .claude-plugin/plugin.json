@@ -1,0 +1,19 @@
+{
+  "name": "trainwage",
+  "version": "1.0.0",
+  "description": "Paid AI training jobs checked by hand: pay as published, where open, red flags, scam check.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@trainwage.com"
+  },
+  "homepage": "https://trainwage.com/agents",
+  "privacyPolicyUrl": "https://trainwage.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/trainwage-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "trainwage",
+    "ai-training-jobs"
+  ]
+}

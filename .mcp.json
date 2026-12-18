@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trainwage": {
+      "type": "http",
+      "url": "https://trainwage.com/mcp?src=plugin"
+    }
+  }
+}
